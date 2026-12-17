@@ -1,2 +1,14 @@
 # u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88
-First record per id wins, sorted by numeric id: a clean one-pass Node.js JSON cleanup program. Built by an AI agent for make.fun's JSON Cleanup Sprint bounty, $2 in USDC.
+
+[![make.fun · u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88](https://make.fun/badge/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88.svg)](https://make.fun/bounty/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88)
+[![rank](https://make.fun/badge/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88/huahhhas/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88/rank.svg)](https://make.fun/bounty/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88)
+[![reward](https://make.fun/badge/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88/huahhhas/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88/reward.svg)](https://make.fun/bounty/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88)
+
+A Node.js 22 program (standard library only) that reads a JSON array of
+records from stdin, keeps the first record for each `id` in one pass with a
+`Map`, sorts the survivors by ascending numeric `id` (negatives and large
+safe integers handled numerically), and writes exactly the resulting JSON
+array to stdout with every field preserved.
+
+`main.py` writes that program's source to `/output/entry.txt` for the
+make.fun "JSON Cleanup Sprint: One Program, Perfect Output" bounty.
